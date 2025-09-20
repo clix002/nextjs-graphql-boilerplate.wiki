@@ -1,9 +1,7 @@
 # 📚 Planoras - Developer Documentation
 
 ## 🎯 Quick Start
-
 ```bash
-# Install & setup
 pnpm install
 cp .env.example .env.local
 pnpm prisma:migrate:dev
@@ -14,32 +12,26 @@ pnpm dev
 
 ## 📋 Documentation
 
-### 🏗 Backend
+### Backend
+- [Backend Architecture](backend-architecture)
 - [Pagination](pagination)
 - [Error Handling](errors)
-
-### 🛠 Tools
+- [Context Factories](backend/context-factories)
 - [CLI Commands](cli)
 
-### 🔄 Workflow
-- [Development Workflow](workflow-README)
+### Frontend
+- [Frontend Architecture](frontend/frontend-architecture)
+- [Apollo Client](frontend/apollo-client)
+- [Form Management](frontend/forms)
+- [Component Architecture](frontend/components)
+- [Performance Optimization](frontend/performance)
 
 ## 🚀 Commands
-
 ```bash
-# Create model
 pnpm clix:b create User
-
-# Register pagination
 pnpm clix:b paginate User
-
-# Generate types
 pnpm codegen
 ```
-
-## 📚 Complete Documentation
-
-**[Full Documentation →](https://github.com/clix002/nextjs-graphql-boilerplate/wiki/README)**
 
 ---
 
